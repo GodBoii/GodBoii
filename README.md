@@ -1,75 +1,31 @@
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,100:000000&height=250&section=header&text=Welcome%20to%20my%20Soul%20Society&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Building%20Agentic%20Systems%20and%20Cognitive%20Architectures&descSize=20&descAlignY=55" alt="Header Banner" width="100%" />
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./dusk.png">
+  <img width="100%" src="./dusk.svg" alt="Prajwal Ghadge — a rooftop cat watching a meteor over the city">
+</picture>
 
-  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=9D4EDD&center=true&vCenter=true&width=800&lines=Building+end-to-end+agentic+systems;Developing+Aetheria+AI-OS+%26+MTPX;Researching+hybrid+transformer+architectures;Implementing+hierarchical+MoE+routing;Exploring+Recursive+Cognitive+Processing" alt="Typing SVG" />
+I build **AI agents** and tools that let you watch them work, from the first prompt to the last click.
 
-  <p>Currently focused on building end-to-end agentic systems, researching advanced transformer architectures, and developing core AI infrastructures.</p>
-</div>
+[Portfolio](https://godboy.dpdns.org/) · [LinkedIn](https://www.linkedin.com/in/prajwal-ghadge-44a1a1242/) · [All repositories](https://github.com/GodBoii?tab=repositories)
 
-<h2 align="center">⚡ Tech Stack</h2>
-<p align="center">
-  <a href="https://skillicons.dev" align="center">
-    <!-- skillicons.dev allows dynamic rendering of beautifully styled SVGs -->
-    <img src="https://skillicons.dev/icons?i=pytorch,python,ts,react,electron,docker,nodejs,linux,nginx,postgres,redis,supabase&theme=dark" alt="My Skills" />
-    <br><br>
-    <img src="https://skillicons.dev/icons?i=vscode,discord,github,cloudflare,bash,vercel,aws,mongodb,git&theme=dark" alt="Secondary Skills" />
-  </a>
-</p>
+## Inside an agent
 
-<h2 align="center">🚀 Current Focus & Work</h2>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./loop.png">
+  <img width="100%" src="./loop.svg" alt="A terminal sends a request through a processor to a browser, where the pointer clicks a button">
+</picture>
 
-<div align="center">
-  <table>
-    <tr>
-      <td width="5%" align="center"></td>
-      <td width="40%" align="center" valign="top">
-        <a href="https://aetheriaai.online/">
-          <!-- Referencing the uploaded image in this repository natively -->
-          <img src="aetheriaai.png" alt="Aetheria AI" width="100%" style="border-radius: 10px;">
-        </a>
-      </td>
-      <td width="10%" align="center"></td>
-      <td width="40%" align="center" valign="top">
-        <a href="https://pypi.org/project/mtpx/0.1.0/">
-          <!-- Referencing the uploaded image in this repository natively -->
-          <img src="mtpx.png" alt="MTPX" width="100%" style="border-radius: 10px;">
-        </a>
-      </td>
-      <td width="5%" align="center"></td>
-    </tr>
-    <tr>
-      <td width="5%"></td>
-      <td align="center" valign="top">
-        <h3><a href="https://github.com/GodBoii/AI-OS">AETHERIA // AI OS</a></h3>
-        <p>An end-to-end agentic desktop OS bridging LLMs and real-world execution. Integrated with secure sandboxing and native local tools under a high-contrast Neo-Brutalist design.</p>
-      </td>
-      <td width="10%"></td>
-      <td align="center" valign="top">
-        <h3><a href="https://pypi.org/project/mtpx/0.1.0/">MTPX</a></h3>
-        <p>A core Python package structured for advanced systems integration, distributed via the Python Package Index to streamline agentic workflows globally.</p>
-      </td>
-      <td width="5%"></td>
-    </tr>
-  </table>
+**[Aetheria AI](https://aetheriaai.online/)** · Turn web research and your own files into a presentation or a website. [Open app](https://aetheriaai.website/) · [Source](https://github.com/GodBoii/Aetheria-ai-website)
 
-  <table>
-    <tr>
-      <td width="33%" align="center" valign="top">
-        <h3>🧠 <br> <a href="https://github.com/GodBoii/Polymathic-Cognitive-Architecture-PCA-">Polymathic Cognitive Architecture</a></h3>
-        <p>A research-oriented transformer language model implementation featuring multiple attention mechanisms (GQA, Lightning, MLA), hierarchical mixture-of-experts routing, and a recursive cognitive processing block.</p>
-      </td>
-      <td width="33%" align="center" valign="top">
-        <h3>📈 <br> <a href="https://github.com/GodBoii/agentic-trading">Agentic Trading API</a></h3>
-        <p>An autonomous end-to-end agentic system tailored for financial markets. Combines multiple LLM intelligence streams to process data and formulate quantitative trading decisions.</p>
-      </td>
-      <td width="33%" align="center" valign="top">
-        <h3>🚌 <br> <a href="https://github.com/GodBoii/Best">BEST Depot Manager</a></h3>
-        <p>A comprehensive Next.js web application for managing bus depot schedules, fleet tracking, and duty allocation, featuring offline-first local storage via IndexedDB and automated reporting.</p>
-      </td>
-    </tr>
-  </table>
-</div>
+**[MTPX](https://github.com/GodBoii/Model-Tool-protocol-)** · Chain tool calls in Python and stream each result as it arrives. [Demos](https://mtp-model-tools-protocol.vercel.app/) · [PyPI](https://pypi.org/project/mtpx/)
 
-<div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,100:000000&height=100&section=footer" alt="Footer Banner" width="100%" />
-</div>
+**[browser-use-control](https://github.com/GodBoii/browser-computer-use-control)** · Watch an agent drive Chromium and replay up to 100 steps per reply. [npm](https://www.npmjs.com/package/browser-use-control)
+
+## More projects
+
+| Project | What you can try |
+| :--- | :--- |
+| [PCA](https://github.com/GodBoii/Polymathic-Cognitive-Architecture-PCA-) | Trace an offline reader’s answers back to Wikipedia passages. |
+| [PolyCognition](https://github.com/GodBoii/agentic-trading) | Review the reasoning behind an agent’s equity research. |
+| [BEST](https://github.com/GodBoii/Best) | Assign bus duties offline and print a depot schedule. |
+| [Seatly](https://github.com/GodBoii/Ticket-booking-3D-deisgn) | Try a 3D seat picker for trains, cinemas and concerts. |
+| [Aetheria Jelly](https://github.com/GodBoii/aetheria-jelly) | Drag a soft-bodied star around a Three.js portfolio. |
