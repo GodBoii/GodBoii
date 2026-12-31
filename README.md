@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="./dusk.png">
-  <img width="100%" src="./dusk.svg" alt="Prajwal Ghadge — a rooftop cat watching a meteor over the city">
+  <img width="100%" src="./dusk.svg" alt="Animated ASCII portrait of Prajwal Ghadge overlooking a moonlit skyline">
 </picture>
 
 I build **AI agents** and tools that let you watch them work, from the first prompt to the last click.
