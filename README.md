@@ -1,63 +1,75 @@
-<picture>
-  <source media="(max-width: 767px)" srcset="./art/field-atlas-pocket.svg">
-  <img width="100%" src="./art/field-atlas.svg" alt="Inside the agent loop: an exploded drawing of a browser window, its tool board and an event trace.">
-</picture>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,100:000000&height=250&section=header&text=Welcome%20to%20my%20Soul%20Society&fontSize=50&fontColor=ffffff&fontAlignY=35&desc=Building%20Agentic%20Systems%20and%20Cognitive%20Architectures&descSize=20&descAlignY=55" alt="Header Banner" width="100%" />
 
-# Prajwal Ghadge
+  <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=700&size=24&pause=1000&color=9D4EDD&center=true&vCenter=true&width=800&lines=Building+end-to-end+agentic+systems;Developing+Aetheria+AI-OS+%26+MTPX;Researching+hybrid+transformer+architectures;Implementing+hierarchical+MoE+routing;Exploring+Recursive+Cognitive+Processing" alt="Typing SVG" />
 
-I’m an AI systems developer in Navi Mumbai. I like being able to see what an agent actually did: which file it opened, what a tool returned, where it clicked.
+  <p>Currently focused on building end-to-end agentic systems, researching advanced transformer architectures, and developing core AI infrastructures.</p>
+</div>
 
-[Portfolio](https://godboy.dpdns.org/) · [Résumé](https://godboy.dpdns.org/resume.html) · [LinkedIn](https://www.linkedin.com/in/prajwal-ghadge-44a1a1242/)
+<h2 align="center">⚡ Tech Stack</h2>
+<p align="center">
+  <a href="https://skillicons.dev" align="center">
+    <!-- skillicons.dev allows dynamic rendering of beautifully styled SVGs -->
+    <img src="https://skillicons.dev/icons?i=pytorch,python,ts,react,electron,docker,nodejs,linux,nginx,postgres,redis,supabase&theme=dark" alt="My Skills" />
+    <br><br>
+    <img src="https://skillicons.dev/icons?i=vscode,discord,github,cloudflare,bash,vercel,aws,mongodb,git&theme=dark" alt="Secondary Skills" />
+  </a>
+</p>
 
-## Three ways into my work
+<h2 align="center">🚀 Current Focus & Work</h2>
 
-### 01 · Aetheria AI
+<div align="center">
+  <table>
+    <tr>
+      <td width="5%" align="center"></td>
+      <td width="40%" align="center" valign="top">
+        <a href="https://aetheriaai.online/">
+          <!-- Referencing the uploaded image in this repository natively -->
+          <img src="aetheriaai.png" alt="Aetheria AI" width="100%" style="border-radius: 10px;">
+        </a>
+      </td>
+      <td width="10%" align="center"></td>
+      <td width="40%" align="center" valign="top">
+        <a href="https://pypi.org/project/mtpx/0.1.0/">
+          <!-- Referencing the uploaded image in this repository natively -->
+          <img src="mtpx.png" alt="MTPX" width="100%" style="border-radius: 10px;">
+        </a>
+      </td>
+      <td width="5%" align="center"></td>
+    </tr>
+    <tr>
+      <td width="5%"></td>
+      <td align="center" valign="top">
+        <h3><a href="https://github.com/GodBoii/AI-OS">AETHERIA // AI OS</a></h3>
+        <p>An end-to-end agentic desktop OS bridging LLMs and real-world execution. Integrated with secure sandboxing and native local tools under a high-contrast Neo-Brutalist design.</p>
+      </td>
+      <td width="10%"></td>
+      <td align="center" valign="top">
+        <h3><a href="https://pypi.org/project/mtpx/0.1.0/">MTPX</a></h3>
+        <p>A core Python package structured for advanced systems integration, distributed via the Python Package Index to streamline agentic workflows globally.</p>
+      </td>
+      <td width="5%"></td>
+    </tr>
+  </table>
 
-Give the workspace a document and a question. Research the answer, follow the tool activity as it happens, and turn the material into a slide deck or a website.
+  <table>
+    <tr>
+      <td width="33%" align="center" valign="top">
+        <h3>🧠 <br> <a href="https://github.com/GodBoii/Polymathic-Cognitive-Architecture-PCA-">Polymathic Cognitive Architecture</a></h3>
+        <p>A research-oriented transformer language model implementation featuring multiple attention mechanisms (GQA, Lightning, MLA), hierarchical mixture-of-experts routing, and a recursive cognitive processing block.</p>
+      </td>
+      <td width="33%" align="center" valign="top">
+        <h3>📈 <br> <a href="https://github.com/GodBoii/agentic-trading">Agentic Trading API</a></h3>
+        <p>An autonomous end-to-end agentic system tailored for financial markets. Combines multiple LLM intelligence streams to process data and formulate quantitative trading decisions.</p>
+      </td>
+      <td width="33%" align="center" valign="top">
+        <h3>🚌 <br> <a href="https://github.com/GodBoii/Best">BEST Depot Manager</a></h3>
+        <p>A comprehensive Next.js web application for managing bus depot schedules, fleet tracking, and duty allocation, featuring offline-first local storage via IndexedDB and automated reporting.</p>
+      </td>
+    </tr>
+  </table>
+</div>
 
-[Open the web app](https://aetheriaai.website/) · [Read the web client source](https://github.com/GodBoii/Aetheria-ai-website) · [Desktop and Android downloads](https://aetheriaai.online/download)
-
-### 02 · MTPX
-
-A Python SDK and CLI for the part between model replies. One tool can use the result of another; your application can follow both calls as a stream of events.
-
-[Explore the runtime](https://github.com/GodBoii/Model-Tool-protocol-) · [Install from PyPI](https://pypi.org/project/mtpx/)
-
-### 03 · browser-use-control
-
-I split this browser controller out of Aetheria’s desktop client. It drives a local Chromium window from Node.js or Electron. The preview shows the pointer and screenshots, so you can replay a run rather than guess what happened.
-
-[Explore the controller](https://github.com/GodBoii/browser-computer-use-control) · [Package on npm](https://www.npmjs.com/package/browser-use-control)
-
-## Away from the agent loop
-
-- **[PCA](https://github.com/GodBoii/Polymathic-Cognitive-Architecture-PCA-) · Reading experiment.** A reader trained from scratch looks for answers in offline Wikipedia articles. Its [lab notes](https://github.com/GodBoii/Polymathic-Cognitive-Architecture-PCA-/blob/main/research/native_qa.md) show where it finds evidence and where it falls short.
-- **[BEST](https://github.com/GodBoii/Best) · Depot scheduling.** Assign drivers and conductors to bus duties offline. IndexedDB keeps the schedule in the browser; the depot can print it on A4.
-- **[CCP](https://github.com/GodBoii/Cross-communication-protocol) · Device pairing.** The .NET Windows and Kotlin Android clients pair a PC and phone to send files directly over the local network.
-- **[Seatly](https://github.com/GodBoii/Ticket-booking-3D-deisgn) · Interface study.** Pick a seat inside a 3D train or venue. It’s a local reservation sandbox, not a real booking service.
-- **[Aetheria Jelly](https://github.com/GodBoii/aetheria-jelly) · Motion study.** Grab and drag a soft-bodied star in a Three.js portfolio.
-
-## A fix in four cells
-
-In an Asciimatics text field, `ab界` is three characters but takes up four terminal cells. Typing it into a four-cell field pushed the cursor out of sight. My [merged fix](https://github.com/peterbrittain/asciimatics/pull/418) scrolls the text just enough to keep the cursor visible.
-
-<picture>
-  <source media="(max-width: 767px)" srcset="./art/four-cells-pocket.svg">
-  <img width="720" src="./art/four-cells.svg" alt="Before: a, b, and the double-width 界 fill the field; the cursor sits outside. After: a scrolls off, leaving b, 界, and a visible cursor in the fourth cell.">
-</picture>
-
-Two other fixes that landed upstream:
-
-- **[GPUABI](https://github.com/skelf-labs/gpuabi/pull/57):** cancelling a CPU mock stream now emits a final entry, so its reader knows the stream is over.
-- **[Wayback Gap Detector](https://github.com/nabikita3974/wayback-gap-detector/pull/177):** check how much space files occupy on disk, not just their byte lengths, before replacing earlier results.
-
-[Browse my merged pull requests](https://github.com/search?q=is%3Apr+is%3Amerged+author%3AGodBoii+-user%3AGodBoii&type=pullrequests) · [Browse my own repositories](https://github.com/GodBoii?tab=repositories&type=source)
-
-<details>
-  <summary>From the archive: the moonlit skyline</summary>
-  <p>The ASCII portrait from the previous edition of this profile.</p>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="./dusk.png">
-    <img width="100%" src="./dusk.svg" alt="Prajwal’s ASCII portrait against a moonlit skyline.">
-  </picture>
-</details>
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:9D4EDD,100:000000&height=100&section=footer" alt="Footer Banner" width="100%" />
+</div>
