@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 92" width="1920" height="368" shape-rendering="crispEdges">
+<title>From a workspace to a tool call to a browser action</title>
+<style>
+@media (prefers-reduced-motion:no-preference){
+ .packet {animation:send 4s linear infinite}
+ .light {animation:pulse 4s ease-in-out infinite}
+ .prompt {transform-origin:56px 42px;animation:type 4s steps(9) infinite}
+ .pointer {animation:click 4s ease-in-out infinite}
+ .result {animation:done 4s steps(1) infinite}
+ @keyframes send {0%,18%{transform:translateX(-92px)} 78%,100%{transform:translateX(179px)}}
+ @keyframes type {0%{transform:scaleX(0)} 21%,96%{transform:scaleX(1)} 100%{transform:scaleX(0)}}
+ @keyframes pulse {0%,39%,65%,100%{opacity:.38} 50%,58%{opacity:1}}
+ @keyframes click {0%,56%,100%{transform:translate(15px,7px)} 74%,88%{transform:translate(0,0)}}
+ @keyframes done {0%,74%,99%{opacity:0} 75%,98%{opacity:1}}
+}
+</style>
+<defs>
+ <linearGradient id="night" x2="0" y2="1"><stop stop-color="#131436"/><stop offset="1" stop-color="#392269"/></linearGradient>
+ <pattern id="dots" width="8" height="8" patternUnits="userSpaceOnUse"><path fill="#53417a" d="M0 0h1v1H0z"/></pattern>
+ <pattern id="pins" width="6" height="6" patternUnits="userSpaceOnUse"><path fill="#ffbc97" d="M0 0h3v6H0z"/></pattern>
+ <path id="bank" fill="url(#pins)" d="M-18 -28h36v56h-36z"/>
+ <path id="star" fill="#ffddb6" d="M-1 -4h2v3h3v2h-3v3h-2v-3h-3v-2h3z"/>
+</defs>
+<path fill="url(#night)" d="M0 0H480V92H0z"/>
+<path fill="url(#dots)" d="M0 0H480V92H0z"/>
+<g fill="none" stroke="#8f72ce" stroke-width="2">
+ <path d="M86 46H395M85 34h66l10-10h32l10 10h74l10-10h32l10 10h66M85 58h66l10 10h32l10-10h74l10 10h32l10-10h66"/>
+</g>
+<path class="packet" fill="#ffac91" d="M183 43h12v6h-12z"/>
+<path class="packet" fill="#fff4cd" d="M190 43h6v6h-6z"/>
+<use href="#star" x="23" y="31"/><use href="#star" x="135" y="68"/><use href="#star" x="275" y="14"/><use href="#star" x="451" y="64"/>
+<!-- Desktop terminal -->
+<path fill="#100e30" d="M45 15h64v4h6v48H99v5h13v7H38v-7h24v-6H39V19h6z"/>
+<path fill="#bd85da" d="M44 15h61v4h6v42h-6v4H44zM62 64h24v8H62z"/>
+<rect x="39" y="15" width="66" height="49" rx="5" fill="#ffdab9"/>
+<rect x="44" y="20" width="56" height="35" rx="4" fill="#211840"/>
+<path fill="#6edcdb" d="M50 26h4v3h3v3h-3v3h-4v-3h3v-3h-3zM61 30h18v3H61zM50 47h11v2H50z"/>
+<path class="prompt" fill="#fc98b1" d="M56 39h29v3H56zM87 39h4v3h-4z"/>
+<path fill="#995889" d="M88 58h9v3h-9zM40 76h67v3H40z"/>
+<path fill="#fff0c7" d="M45 70h57v3h5v3H40v-3h5z"/>
+<path stroke="#c580a3" stroke-dasharray="3 2" stroke-width="2" d="M47 73h52"/>
+<!-- Tool runtime -->
+<g transform="translate(240 46)">
+ <use href="#bank"/><use href="#bank" transform="rotate(90)"/>
+ <rect x="-23" y="-23" width="46" height="46" fill="#100d2c" stroke="#cb9af1" stroke-width="2"/>
+ <rect x="-18" y="-18" width="36" height="36" fill="#55327e"/>
+ <path class="light" fill="#ffab9a" d="M-2-15h4v6h3v4h4v3h6v4H9v3H5v4H2v6h-4V9h-3V5h-4V2h-6v-4h6v-3h4v-4h3z"/>
+ <rect x="-4" y="-4" width="8" height="8" fill="#fff7cd"/>
+</g>
+<!-- Browser replay -->
+<rect x="364" y="18" width="76" height="59" rx="5" fill="#100d2c"/>
+<rect x="361" y="15" width="76" height="59" rx="4" fill="#cca8fb"/>
+<path fill="#211940" d="M364 26h70v45h-70z"/>
+<path stroke="#492565" stroke-width="3" stroke-dasharray="3 2" d="M366 21h14"/>
+<path fill="#ffad9a" d="M370 33h23v19h-23z"/>
+<path fill="#ab5490" d="M370 49l8-9 6 6 4-4 5 6v4h-23z"/>
+<path fill="#fff1c5" d="M386 36h4v4h-4zM398 34h27v3h-27zM370 59h18v3h-18z"/>
+<path fill="#997bbb" d="M398 41h22v2h-22zM398 47h17v2h-17z"/>
+<path fill="#f48aa8" d="M398 54h28v11h-28z"/>
+<path class="result" fill="#73e5d0" d="M398 54h28v11h-28z"/>
+<path class="pointer" fill="#fff7dd" stroke="#14112f" stroke-width="1.5" d="M411 58v17l5-5 4 8 4-2-4-8h7z"/>
+</svg>
