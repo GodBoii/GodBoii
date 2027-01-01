@@ -21,34 +21,23 @@
 <div align="center">
   <table>
     <tr>
-      <td width="5%" align="center"></td>
-      <td width="40%" align="center" valign="top">
+      <td width="50%" align="center" valign="top">
         <a href="https://aetheriaai.online/">
-          <!-- Referencing the uploaded image in this repository natively -->
-          <img src="aetheriaai.png" alt="Aetheria AI" width="100%" style="border-radius: 10px;">
+          <img src="art/aetheria-home.jpg" alt="Aetheria AI’s illustrated homepage: Overview, Workspaces, Plugins and Download" width="100%">
         </a>
+        <h3><a href="https://aetheriaai.online/">AETHERIA // AI OS</a></h3>
+        <p>An AI workspace for chat, coding, video creation and desktop tasks.</p>
       </td>
-      <td width="10%" align="center"></td>
-      <td width="40%" align="center" valign="top">
-        <a href="https://pypi.org/project/mtpx/0.1.0/">
-          <!-- Referencing the uploaded image in this repository natively -->
-          <img src="mtpx.png" alt="MTPX" width="100%" style="border-radius: 10px;">
+      <td width="50%" align="center" valign="top">
+        <a href="https://pypi.org/project/mtpx/">
+          <img src="mtpx.png" alt="MTPX on the Python Package Index" width="100%">
         </a>
+        <h3><a href="https://pypi.org/project/mtpx/">MTPX</a> · PyPI</h3>
+        <p>A Python runtime for connecting models to tools and running agents.</p>
+        <hr>
+        <h3><a href="https://www.npmjs.com/package/browser-use-control">browser-use-control</a> · npm</h3>
+        <p>Control local Chromium from Node.js or Electron. Preview the browser live or replay its actions.</p>
       </td>
-      <td width="5%" align="center"></td>
-    </tr>
-    <tr>
-      <td width="5%"></td>
-      <td align="center" valign="top">
-        <h3><a href="https://github.com/GodBoii/AI-OS">AETHERIA // AI OS</a></h3>
-        <p>An end-to-end agentic desktop OS bridging LLMs and real-world execution. Integrated with secure sandboxing and native local tools under a high-contrast Neo-Brutalist design.</p>
-      </td>
-      <td width="10%"></td>
-      <td align="center" valign="top">
-        <h3><a href="https://pypi.org/project/mtpx/0.1.0/">MTPX</a></h3>
-        <p>A core Python package structured for advanced systems integration, distributed via the Python Package Index to streamline agentic workflows globally.</p>
-      </td>
-      <td width="5%"></td>
     </tr>
   </table>
 
